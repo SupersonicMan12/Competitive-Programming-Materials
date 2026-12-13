@@ -10,5 +10,5 @@ Includes work from across three school years, with credits to:
 
 2025-2026 Introduction Course Slides	Jingzhe Ai, Brian Deng
 
-2026-2027 Club Sessions.                Andrew Wang, Ibai Shen (potentially)
+2026-2027 Club Sessions.                Andrew Wang, Ibai Shen
 ```
