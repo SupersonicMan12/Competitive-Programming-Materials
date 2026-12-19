@@ -2,7 +2,7 @@
 
 ```text
 
-Includes work from across three school years, with credits to:
+Includes work from across four school years, with credits to:
 
 2024-2025 Club Sessions.		Hans Zhu, Andrew Wang, Jingzhe Ai
 
