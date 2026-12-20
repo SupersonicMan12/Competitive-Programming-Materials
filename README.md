@@ -1,4 +1,4 @@
-# Slides from SHSID Competitive Programming Club Sessions
+# Slides from SHSID OI/Competitive Programming Club Sessions
 
 ```text
 
